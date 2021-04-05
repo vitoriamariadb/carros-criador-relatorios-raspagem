@@ -1,0 +1,55 @@
+# Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# Logs e dados
+logs/
+*.log
+data/raw/
+data/processed/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Evidencias de IA
+Task_Final/
+IMPORTANT.md
+*.claude.md
+*_AI_*.md
+
+# Secrets
+.env
+*.key
+*.pem
+.git-credentials
+config/secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Selenium
+chromedriver
+geckodriver
+*.exe
+
+# ML Models
+models/*.pkl
+models/*.joblib
+
+# Reports
+reports/*.html
+reports/*.pdf
