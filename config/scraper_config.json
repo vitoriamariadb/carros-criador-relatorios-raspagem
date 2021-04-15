@@ -1,0 +1,25 @@
+{
+  "scraper": {
+    "headless": true,
+    "timeout": 10,
+    "max_pages": 5,
+    "delay_between_requests": 2
+  },
+  "target_sites": [
+    {
+      "name": "site_exemplo",
+      "url": "https://exemplo.com/carros",
+      "enabled": false
+    }
+  ],
+  "selectors": {
+    "vehicle_card": "vehicle-card",
+    "title": "vehicle-title",
+    "price": "vehicle-price",
+    "year": "vehicle-year",
+    "km": "vehicle-km",
+    "fuel": "vehicle-fuel",
+    "transmission": "vehicle-transmission",
+    "color": "vehicle-color"
+  }
+}
