@@ -18,11 +18,9 @@ data/processed/
 # Notebooks
 .ipynb_checkpoints/
 
-# Evidencias de IA
+# Temporarios
 Task_Final/
 IMPORTANT.md
-*.claude.md
-*_AI_*.md
 
 # Secrets
 .env

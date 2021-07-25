@@ -33,6 +33,8 @@ class DataCleaner:
 
         self.transmission_mapping = {
             'manual': 'Manual',
+            'automático': 'Automático',
+            'automática': 'Automático',
             'automatico': 'Automático',
             'automatica': 'Automático',
             'cvt': 'Automático',
@@ -115,9 +117,11 @@ class DataCleaner:
         if pd.isna(price):
             return None
 
-        # Se já é número, retorna
         if isinstance(price, (int, float)):
-            return float(price)
+            value = float(price)
+            if 5000 <= value <= 1000000:
+                return value
+            return None
 
         # Remove caracteres não numéricos
         price_str = str(price)

@@ -100,7 +100,14 @@ class HTMLParser:
     def _extract_text(self, element, class_name: str) -> Optional[str]:
         """Extrai texto de elemento por classe."""
         elem = element.find(class_=class_name)
-        return elem.get_text(strip=True) if elem else None
+        if not elem:
+            classes = element.get('class', [])
+            if class_name in classes:
+                elem = element
+        if elem:
+            text = elem.get_text(strip=True)
+            return text.title() if text else None
+        return None
 
     def _extract_price(self, card) -> Optional[float]:
         """Extrai e converte preço."""
@@ -140,7 +147,10 @@ class HTMLParser:
         if not km_text:
             return None
 
-        # Remove tudo exceto dígitos
+        mil_match = re.search(r'(\d+)\s*mil', km_text, re.IGNORECASE)
+        if mil_match:
+            return int(mil_match.group(1)) * 1000
+
         km_clean = re.sub(r'\D', '', km_text)
 
         try:
