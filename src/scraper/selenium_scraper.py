@@ -171,3 +171,4 @@ class CarScraper:
 
 
 # "A disciplina é a ponte entre objetivos e conquistas." - Jim Rohn
+
