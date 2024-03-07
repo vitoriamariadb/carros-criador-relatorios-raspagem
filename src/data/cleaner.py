@@ -274,3 +274,4 @@ class DataCleaner:
 
 
 # "A perfeição não é alcançável, mas se perseguirmos a perfeição podemos alcançar a excelência." - Vince Lombardi
+
