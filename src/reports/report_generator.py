@@ -367,3 +367,4 @@ class ReportGenerator:
 
 
 # "Quem não pode fazer o que quer, que faça o que pode." - Terêncio
+
