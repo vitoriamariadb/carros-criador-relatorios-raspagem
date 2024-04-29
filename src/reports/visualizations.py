@@ -377,3 +377,4 @@ class Visualizer:
 
 
 # "O que não pode ser medido não pode ser melhorado." - Peter Drucker
+
