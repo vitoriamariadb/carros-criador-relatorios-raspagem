@@ -204,3 +204,4 @@ class TestHTMLParser:
 
 
 # "Testes não são uma garantia de ausência de bugs, mas aumentam a confiança." - Edsger Dijkstra
+
