@@ -233,3 +233,4 @@ class TestPricePredictor:
 
 
 # "A qualidade nunca é um acidente; é sempre o resultado de um esforço inteligente." - John Ruskin
+
